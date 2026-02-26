@@ -1,4 +1,4 @@
-import os
+
 import shutil
 from pathlib import Path
 import tkinter as tk
@@ -16,12 +16,16 @@ def organizar_arquivos():
     caminho = Path(pasta)
 
     tipos_arquivos = {
+        "COREL": [".vdr"],
+        "DWG": [".dwg"],
         "PDF": [".pdf"],
-        "Imagens": [".png", ".jpg", ".jpeg", ".gif"],
+        "Imagens": [".png", ".jpg", ".jpeg", ".gif",".tif",".webp"],
         "Planilhas": [".xls", ".xlsx", ".csv"],
-        "Documentos": [".doc", ".docx", ".txt"],
+        "Documentos": [".doc", ".docx", ".txt",".pptx"],
         "Vídeos": [".mp4", ".mkv", ".avi"],
-        "Compactados": [".zip", ".rar"]
+        "Compactados": [".zip", ".rar"],
+        "Musicas": [".mp3",".wma",".aac / .m4a","(.wav"],
+        "APPs": [".exe"]
     }
 
     resultado_texto.delete(1.0, tk.END)
@@ -52,8 +56,8 @@ def selecionar_pasta():
 
 # Criando janela
 janela = tk.Tk()
-janela.title("Organizador de Arquivos")
-janela.geometry("600x400")
+janela.title("Organizador de Arquivos.ivi")
+janela.geometry("400x200")
 
 caminho_var = tk.StringVar()
 
